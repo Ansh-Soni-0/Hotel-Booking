@@ -1,10 +1,12 @@
 
-const Webhook = require("svix");
+// const Webhook = require("svix");
+const {Webhook} = require("svix");
 const User = require("../models/user");
 
 const clerkWebhooks = async (req , res) => {
 
     try {
+        console.log(req.body)
         //create a svix instance with clerk webhook secret
         const whook = new Webhook(process.env.CLERK_WEBHOOK_SECRET)
 

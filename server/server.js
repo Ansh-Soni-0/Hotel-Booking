@@ -1,7 +1,7 @@
+require("dotenv").config()
 const express = require("express")
 const cors = require("cors")
 const connectDB = require("./configs/db")
-require("dotenv").config()
 
 const { clerkMiddleware } = require("@clerk/express");
 const clerkWebhooks = require("./controllers/clerkWebhooks");
